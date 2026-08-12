@@ -30,6 +30,18 @@ I'm a software engineer from Costa Rica, currently working with **Grupo Montecri
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 
+## Achievements & Activity
+
+<div align="center">
+
+![GitHub trophies](https://github-profile-trophy.vercel.app/?username=MatiasCamposChaves&theme=flat&no-frame=true&margin-w=12&margin-h=12&column=4)
+
+![Matias GitHub stats](https://github-readme-stats.vercel.app/api?username=MatiasCamposChaves&show_icons=true&theme=default&hide_border=true&include_all_commits=true)
+
+![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=MatiasCamposChaves&layout=compact&hide_border=true)
+
+</div>
+
 ## Featured Project
 
 ### Personal Portfolio
