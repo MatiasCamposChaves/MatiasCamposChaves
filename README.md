@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hi, I'm Matias Campos Chaves
 
-<!--
-**MatiasCamposChaves/MatiasCamposChaves** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Full Stack Software Engineer from Costa Rica, currently working with Grupo Montecristo / DrMax building software across backend, frontend, and databases.
 
-Here are some ideas to get you started:
+## About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Building full stack solutions with C#, React, JavaScript, HTML/CSS, and MySQL.
+- Experience developing software for DrMax as part of Grupo Montecristo.
+- Software Engineering background from Universidad CENFOTEC.
+- Interested in AI-assisted development, clean user interfaces, and practical business tools.
+- Native Spanish speaker with B2 English proficiency.
+
+## Tech Stack
+
+C# · React · JavaScript · Java · Python · MySQL · SQL Server · HTML · CSS · Tailwind CSS · Ruby on Rails
+
+## Featured Portfolio
+
+[matiascamposchaves.github.io](https://matiascamposchaves.github.io/)
+
+## Contact
+
+- LinkedIn: [matias-campos-a5b160274](https://www.linkedin.com/in/matias-campos-a5b160274/)
+- GitHub: [MatiasCamposChaves](https://github.com/MatiasCamposChaves)
+- Email: [matiastrabajo974@gmail.com](mailto:matiastrabajo974@gmail.com)
